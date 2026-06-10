@@ -134,6 +134,14 @@
                     <span class="text-[13px] font-medium text-ink">Ajukan Izin</span>
                     <i class="fas fa-chevron-right text-[10px] text-ink-faint ml-auto"></i>
                 </a>
+                <a href="{{ route('izin.riwayat') }}"
+                   class="flex items-center gap-3 p-3 rounded-lg border border-line hover:border-ocean/30 hover:bg-ocean/5 transition no-underline group">
+                    <div class="w-8 h-8 rounded-lg bg-ocean/10 flex items-center justify-center group-hover:bg-ocean/20 transition">
+                        <i class="fas fa-folder-open text-ocean text-sm"></i>
+                    </div>
+                    <span class="text-[13px] font-medium text-ink">Riwayat Izin</span>
+                    <i class="fas fa-chevron-right text-[10px] text-ink-faint ml-auto"></i>
+                </a>
                 <a href="{{ route('jadwal.index') }}"
                    class="flex items-center gap-3 p-3 rounded-lg border border-line hover:border-ocean/30 hover:bg-ocean/5 transition no-underline group">
                     <div class="w-8 h-8 rounded-lg bg-ocean/10 flex items-center justify-center group-hover:bg-ocean/20 transition">

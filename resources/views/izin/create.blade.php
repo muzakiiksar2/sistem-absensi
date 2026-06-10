@@ -76,7 +76,7 @@
                 </h2>
             </div>
 
-            <form action="{{ route('izin.store') }}" method="POST" class="p-6">
+            <form action="{{ route('izin.store') }}" method="POST" enctype="multipart/form-data" class="p-6">
                 @csrf
 
                 {{-- Pilih tanggal piket yang akan diizinkan --}}
